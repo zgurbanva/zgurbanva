@@ -1,17 +1,18 @@
 <h1 align="center">Zeynab Gurbanova</h1>
 
-<h3 align="center">
+<div align="center">
+
+<h3>
   <a href="https://github.com/zgurbanva">@zgurbanva</a>
 </h3>
 
-<p align="center">
+<p>
   Computer Science Student | AI & Machine Learning Enthusiast
 </p>
 
-<p align="center">
+<p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=EF93C4&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+profile!;Exploring+AI+%26+Machine+Learning;Building+and+Learning+Every+Day" />
 </p>
-<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:DDA0DD,100:FF69B4&height=220&section=header&text=Zeynab%20Gurbanova&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
@@ -147,11 +148,13 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zgurbanva/zgurbanva/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zgurbanva/zgurbanva/output/github-contribution-grid-snake.svg">
-  <img alt="Pink Contribution Snake" src="https://raw.githubusercontent.com/zgurbanva/zgurbanva/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
+<a href="https://github.com/zgurbanva">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zgurbanva/zgurbanva/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zgurbanva/zgurbanva/output/github-contribution-grid-snake.svg">
+    <img alt="Pink Contribution Snake" src="https://raw.githubusercontent.com/zgurbanva/zgurbanva/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</a>
 
 </div>
 
@@ -162,12 +165,12 @@
 <div align="center">
 
 <a href="https://github.com/zgurbanva">
-<img src="https://img.shields.io/badge/GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://www.linkedin.com/in/zeynab-gurbanova-661036329"/>
+  <img src="https://img.shields.io/badge/GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<a href="https://www.linkedin.com/in/zeynab-gurbanova-661036329/">
+  <img src="https://img.shields.io/badge/LinkedIn-F8BBD0?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 <br/><br/>
 

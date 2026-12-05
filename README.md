@@ -1,3 +1,16 @@
+<h1 align="center">Zeynab Gurbanova</h1>
+
+<h3 align="center">
+  <a href="https://github.com/zgurbanva">@zgurbanva</a>
+</h3>
+
+<p align="center">
+  Computer Science Student | AI & Machine Learning Enthusiast
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=EF93C4&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+profile!;Exploring+AI+%26+Machine+Learning;Building+and+Learning+Every+Day" />
+</p>
 <div align="center">
 
 <picture>
@@ -152,23 +165,9 @@
 <img src="https://img.shields.io/badge/GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-F8BBD0?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://www.linkedin.com/in/zeynab-gurbanova-661036329"/>
 </a>
-<a href="YOUR_X_URL">
-<img src="https://img.shields.io/badge/X-FF69B4?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="YOUR_INSTAGRAM_URL">
-<img src="https://img.shields.io/badge/Instagram-EF93C4?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="YOUR_TIKTOK_URL">
-<img src="https://img.shields.io/badge/TikTok-F8BBD0?style=for-the-badge&logo=tiktok&logoColor=white"/>
-</a>
-<a href="YOUR_YOUTUBE_URL">
-<img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+
 
 <br/><br/>
 
